@@ -1,0 +1,14 @@
+#!/usr/bin/env bash
+# Benchmark 90-second TC training runs with different thread counts.
+PY=../../rl2048/.venv/Scripts/python.exe
+O=../../rl2048/outputs/exp
+L=$O/logs
+INIT="--init $O/R300/weights_final.npy --init-tc $O/R300"
+COMMON="--games 100000000 --minutes 1.5 --alpha 0.0025 --tc --mode backward --seed 5 --log-every 500 --eval-games 0 --no-save-weights"
+i=0
+for T in 1 2 4 6 8 12; do
+  ID=T90$i
+  $PY nt6.py train --id $ID $INIT $COMMON --threads $T > $L/$ID.log 2>&1
+  echo "$ID threads=$T done"
+  i=$((i + 1))
+done

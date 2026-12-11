@@ -1,0 +1,16 @@
+{
+  "model": "random",
+  "episodes_requested": 2,
+  "episodes_completed": 0,
+  "episodes_truncated": 2,
+  "evaluation_complete": false,
+  "mean_score": null,
+  "score_std": null,
+  "std_ddof": 1,
+  "reached_512": 0,
+  "rate_512": null,
+  "reached_1024": 0,
+  "rate_1024": null,
+  "reached_2048": 0,
+  "rate_2048": null
+}

@@ -1,0 +1,23 @@
+/.venv/
+/.cache/
+/outputs/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+*.nbc
+*.nbi
+.ipynb_checkpoints/
+
+/backups/
+/presentation/
+/과제 공지사항.txt
+/rl2048-afterstate-sequence.html
+
+/rl2048/outputs/**/*
+!/rl2048/outputs/**/
+!/rl2048/outputs/**/*.csv
+!/rl2048/outputs/**/*.json
+!/rl2048/outputs/**/*.png
+!/rl2048/outputs/exp/plan_eval/R402_summary.md
+!/rl2048/outputs/exp/plan_eval/R402d2_summary.md
+!/rl2048/outputs/exp/plan_eval/taste_summary.md

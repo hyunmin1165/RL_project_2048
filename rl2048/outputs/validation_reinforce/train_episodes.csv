@@ -1,0 +1,13 @@
+﻿episode,env_steps,score,training_return,max_tile,steps,terminated,truncated
+1,174,1712,1712.0,128,174,True,False
+2,281,992,992.0,128,107,True,False
+3,342,344,344.0,32,61,True,False
+4,470,1184,1184.0,128,128,True,False
+5,621,1448,1448.0,128,151,True,False
+6,728,824,824.0,64,107,True,False
+7,853,1208,1208.0,128,125,True,False
+8,1008,1496,1496.0,128,155,True,False
+9,1099,660,660.0,64,91,True,False
+10,1193,708,708.0,64,94,True,False
+11,1332,1344,1344.0,128,139,True,False
+12,1500,2132,2132.0,256,168,False,True
